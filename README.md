@@ -1,4 +1,5 @@
-[ReadMe.md](https://github.com/user-attachments/files/35563374/ReadMe.md) <img align="right" width="320" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" />
+[ReadMe.md](https://github.com/user-attachments/files/35563374/ReadMe.md) 
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 # 💫 About Me:
 I'm Nguyễn Lê Khánh Huy, an Information Technology student at Ho Chi Minh City University of Industry and Trade (HUIT).<br><br>I enjoy building applications, learning new technologies, and turning ideas into practical software projects.<br><br>My current interests include:<br><br>💻Desktop Application Development<br>💻 Software Engineering<br>🤖 Machine Learning & Artificial Intelligence<br><br>I am continuously improving my programming skills through academic projects, personal projects, and teamwork.
 
